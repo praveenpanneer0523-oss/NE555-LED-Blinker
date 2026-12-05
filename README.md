@@ -27,7 +27,7 @@ The circuit continuously switches an LED ON and OFF without requiring an externa
 
 ## Project Development Stages
 1. Circuit concept and component selection
-2. Schematic design
+2. Schematic design ![image alt](https://github.com/praveenpanneer0523-oss/NE555-LED-Blinker/blob/main/schematic.png.png?raw=true)
 3. Footprint assignment
 4. PCB component placement
 5. PCB routing
