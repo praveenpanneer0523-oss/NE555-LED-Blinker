@@ -30,7 +30,7 @@ The circuit continuously switches an LED ON and OFF without requiring an externa
 2. Schematic design ![image alt](https://github.com/praveenpanneer0523-oss/NE555-LED-Blinker/blob/main/schematic.png.png?raw=true)
 3. Footprint assignment
 4. PCB component placement
-5. PCB routing
+5. PCB routing ![image alt](https://github.com/praveenpanneer0523-oss/NE555-LED-Blinker/blob/main/pcb-routed.png.png?raw=true)
 6. Ground copper zone
 7. Silkscreen design
 8. Design Rule Check
