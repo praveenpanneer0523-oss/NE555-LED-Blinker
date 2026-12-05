@@ -43,7 +43,7 @@ PCB routing and initial manufacturing-file generation completed. Electrical veri
 This project is helping me understand practical analog circuit design, PCB layout, component footprints, routing, design-rule checking and hardware documentation.
 
 ## Future Improvements
-- Assemble the PCB.
+- Assemble the PCB
 - Test the LED blinking operation.
 - Measure the output frequency.
 - Compare theoretical and measured results.
